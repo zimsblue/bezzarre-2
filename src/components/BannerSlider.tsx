@@ -34,7 +34,7 @@ export function BannerSlider() {
             key={i}
             className="flex h-56 min-w-full items-center justify-center bg-secondary font-display text-xl text-muted-foreground md:h-96"
           >
-            Banner {i + 1}
+            Empty
           </div>
         ))}
       </div>
